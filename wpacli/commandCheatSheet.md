@@ -5,7 +5,7 @@
 `scan_reslts` : shows results of scan
 # Add network
 `add_network` : opens network configuration
-`set_network 0 ssid "<ssidOfNetwork>"` : sets network SSID\n
+`set_network 0 ssid "<ssidOfNetwork>"` : sets network SSID</br>
 `set_network 0 psk "<wifiPassword>"` : sets password(Preshared Key [PSK])
 *if no password on network* `set_network 0 key_mgmt NONE`
 `enable_network 0` : enables network 
